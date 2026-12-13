@@ -7,6 +7,26 @@ author_profile: true
 
 <div class="portfolio-page" markdown="0">
 <p class="portfolio-intro">Selected projects in human-centered product design, biomedical data science, machine learning, and scalable analytics.</p>
+<article class="portfolio-card" id="game-diffusion">
+<h2>Game Diffusion: Interactive Web Application</h2>
+<p class="portfolio-meta">Rice Machine Learning Club · Front-End Developer · Dec 2024–Mar 2025</p>
+<div class="portfolio-tags"><span>React</span><span>JavaScript</span><span>HTML Canvas</span><span>React Router</span><span>Human–AI interaction</span></div>
+<p class="portfolio-summary">A collaborative browser-based prototype for AI-assisted game asset design. The application combines freehand sketch input, text prompts, asset previews, and an interactive drag-and-drop map editor.</p>
+<div class="portfolio-links portfolio-materials"><a class="portfolio-link material-link" href="https://github.com/victorianian610/Game-Diffusion-Project" target="_blank" rel="noopener">View GitHub repository <span aria-hidden="true">↗</span></a> <a class="portfolio-link material-link" href="{{ '/files/Game_Diffusion_Workflow.png' | relative_url }}" target="_blank" rel="noopener">View full-size demo <span aria-hidden="true">↗</span></a></div>
+<figure style="margin:1rem 0;">
+<a href="{{ '/files/Game_Diffusion_Workflow.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/files/Game_Diffusion_Workflow.png' | relative_url }}" alt="Four-step Game Diffusion workflow: game selection, character sketch and prompt, asset preview, and drag-and-drop map editing" loading="lazy" style="width:100%;height:auto;border:1px solid #dce3e9;border-radius:8px;"></a>
+<figcaption class="portfolio-note">Frontend workflow demonstration using bundled sample assets; no live model inference. The updated demo interface was prepared for portfolio presentation.</figcaption>
+</figure>
+<details class="portfolio-details"><summary>Technical features and contributions</summary>
+<ul class="portfolio-bullets">
+<li>Developed a multi-page React application using JavaScript, HTML/CSS, and React Router, building reusable components for AI-assisted game asset design, sketch and text prompt input, and interactive asset previews.</li>
+<li>Implemented HTML Canvas drawing tools and a drag-and-drop map editor using JavaScript event handling and dynamic DOM manipulation, enabling user-driven visual content creation.</li>
+<li>The team prototype also includes sign-up and sign-in interfaces with Google OAuth, REST API requests, and client-side state management.</li>
+</ul>
+</details>
+<p class="portfolio-note">Team project · Original development: 2024–2025. Demo screenshots show the frontend prototype, not an end-to-end deployed image-generation service.</p>
+</article>
+
 <article class="portfolio-card" id="communa">
 <h2>Communa: Human-Centered Product Design</h2>
 <p class="portfolio-meta">Rice Design-a-thon · UI/UX Designer &amp; Project Lead · Feb–Mar 2025</p>
