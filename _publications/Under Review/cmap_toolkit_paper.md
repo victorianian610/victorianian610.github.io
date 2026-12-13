@@ -1,10 +1,11 @@
 ---
 title: "The Cultural Mapping and Pattern Analysis (CMAP) Visualization Toolkit: Open Source Text Analysis for Qualitative and Computational Social Science"
 collection: publications
-category: "under-review"
+category: preprint
+type: preprint
 permalink: /publication/under-review/cmap_toolkit
 venue: "arXiv preprint"
-status: "Under Review"
+status: "Preprint"
 date: 2025-10-16
 citation: >
   Abramson, C. M., & <strong>Nian, Y.</strong> (2025).

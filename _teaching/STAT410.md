@@ -4,7 +4,8 @@ collection: teaching
 type: "Teaching Assistant"
 permalink: /teaching/stat410
 venue: "Rice University"
-last_modified_at: 2025-01-01
+date: 2025-05-01
+terms: "Spring 2024, Fall 2024, Spring 2025"
 location: "Houston, TX"
 ---
 

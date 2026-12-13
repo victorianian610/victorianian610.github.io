@@ -12,7 +12,7 @@ site_theme               : "air" # Currently available options are "default", "a
 title                    : "Victoria's Homepage"
 title_separator          : "-"
 name                     : &name "Yuhan (Victoria) Nian"
-description              : &description "Yuhan's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Yuhan Nian | Statistical learning, biomedical data science, and trustworthy AI"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://victorianian610.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,9 +26,10 @@ author:
   avatar           : "yuhan_avatar.jpg"
   name             : "Yuhan (Victoria) Nian"
   pronouns         : "She/Her/Hers"
-  employer         : "Rice University"
+  employer         : "Columbia University"
   uri              : # URL
-  email            : "vn23@rice.edu" 
+  email            : "yn2515@columbia.edu"
+  location         : "New York, NY" 
 
   # Academic websites
   #academia         : # URL
@@ -59,12 +60,14 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
-  manuscripts:
-    title: 'Journal Articles'    
-  conferences:
-    title: 'Conference Papers'
+  journal:
+    title: 'Journal Articles'
+  preprint:
+    title: 'Preprints'
+  manuscript:
+    title: 'Manuscripts'
+  conference:
+    title: 'Conference Presentations'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

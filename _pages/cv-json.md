@@ -3,25 +3,12 @@ layout: archive
 title: "Curriculum Vitae"
 permalink: /CV/
 author_profile: false
+redirect_from:
+  - /cv-json/
 ---
 
-{% include base_path %}
-
-<div class="cv-container" style="text-align:center; margin-top:2rem;">
-  <h1 style="margin-bottom:1rem;">Yuhan (Victoria) Nian — Curriculum Vitae</h1>
-
-  <!-- Embedded PDF -->
-  <div class="cv-preview" style="margin: 0 auto; max-width: 850px; height: 1100px; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-    <iframe
-      src="{{ base_path }}/files/Yuhan_Nian_CV.pdf"
-      width="100%"
-      height="100%"
-      style="border:none;">
-    </iframe>
-  </div>
-
-  <div style="margin-top:1.5rem;">
-    <a href="{{ base_path }}/files/Yuhan_Nian_CV.pdf" class="btn btn--primary" target="_blank">📄 Download CV (PDF)</a>
-    <a href="{{ base_path }}/cv-json/" class="btn btn--inverse">🧾 View JSON Version</a>
-  </div>
+<p><a href="{{ '/files/Yuhan_Nian_CV.pdf' | relative_url }}" class="btn btn--primary">Download CV (PDF)</a></p>
+<p>For a more comprehensive overview, see <a href="{{ '/research/' | relative_url }}">Research</a>, <a href="{{ '/projects/' | relative_url }}">Projects</a>, and <a href="{{ '/experience/' | relative_url }}">Professional Experience</a>.</p>
+<div style="width:100%; max-width:850px; margin:1rem auto;">
+  <iframe title="Yuhan Nian curriculum vitae" src="{{ '/files/Yuhan_Nian_CV.pdf' | relative_url }}" style="width:100%; height:80vh; min-height:480px; border:1px solid #ddd; border-radius:4px;" loading="lazy"></iframe>
 </div>
