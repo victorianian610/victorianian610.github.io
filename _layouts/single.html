@@ -36,6 +36,11 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' %}
+          {% if page.category == 'journal' %}<p>{{ page.venue }}{% if page.year %}, {{ page.year }}{% endif %}</p>
+          {% elsif page.category == 'conference' %}<p>Conference presentation · {{ page.venue }}{% if page.location %} · {{ page.location }}{% endif %}</p>
+          {% elsif page.category == 'preprint' %}<p>Preprint · {{ page.venue }}</p>
+          {% elsif page.category == 'manuscript' %}<p>{% if page.status == 'Under Review' %}Manuscript under review at {{ page.venue }}{% else %}Manuscript in preparation{% endif %}</p>{% endif %}
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}

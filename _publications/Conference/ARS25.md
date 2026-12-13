@@ -12,6 +12,13 @@ citation: >
   <em>Pragmatic Sensemaking: Semantic Maps of Dementia Narratives.</em>
   <em>ARS’25: Tenth International Workshop on Social Network Analysis — Networks in Culture, Culture in Networks.</em>
   Naples, Italy.
+display_order: 6
+display_authors: Corey M. Abramson, Kieran Turner, Ignacia Arteaga, Alma Hernández de Jesús, Brandi Ginn, Yuhan Nian, Daniel Dohan
+display_year: '2025'
+display_venue: ARS’25 · Networks in Culture, Culture in Networks · Naples, Italy
+display_kind: Conference presentation
+display_link: ''
+display_action: ''
 ---
 
 This presentation introduced a computational framework for mapping cultural schemas in dementia narratives using semantic network analysis.  

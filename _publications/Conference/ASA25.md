@@ -11,6 +11,13 @@ citation: >
   <em>Pragmatic Sensemaking: Mapping the Cultural Work of Living with Dementia.</em>
   <em>American Sociological Association Annual Meeting — Computational Approaches to Culture and Cognition</em>
   (sponsored by the Section on Social Psychology), Chicago, IL.
+display_order: 5
+display_authors: Corey M. Abramson, Kieran Turner, Ignacia Arteaga, Alma Hernández de Jesús, Brandi Ginn, Yuhan Nian, Daniel Dohan
+display_year: '2025'
+display_venue: American Sociological Association Annual Meeting · Chicago, IL
+display_kind: Conference presentation
+display_link: ''
+display_action: ''
 ---
 
 This presentation explored how individuals living with dementia construct meaning and continuity in their everyday lives.  

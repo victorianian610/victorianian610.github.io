@@ -11,6 +11,13 @@ citation: >
   <strong>Nian, Y.</strong>, Liu, J., & Li, M. (2025).
   <em>Trustworthy Online Conformal Prediction by Super Learner Ensembling.</em>
   Manuscript in preparation; available upon request.
+display_order: 3
+display_authors: Yuhan Nian, J. Liu, M. Li
+display_year: ''
+display_venue: First-author manuscript · In preparation
+display_kind: Manuscript in preparation
+display_link: /files/44_Nian_vn23.pdf
+display_action: View poster (PDF)
 ---
 
 This manuscript introduces a **Super Learner–based online conformal prediction framework** designed to achieve valid coverage guarantees while improving predictive efficiency through adaptive meta-learning.  

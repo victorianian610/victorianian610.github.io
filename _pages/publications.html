@@ -4,15 +4,39 @@ title: "Publications & Manuscripts"
 permalink: /publications/
 author_profile: true
 ---
-
-{% include base_path %}
-{% assign categories_in_order = "journal,preprint,manuscript,conference" | split: "," %}
-{% for category_key in categories_in_order %}
-  {% assign posts_in_category = site.publications | where: "category", category_key %}
-  {% if posts_in_category.size > 0 %}
-    <h2>{{ site.publication_category[category_key].title }}</h2>
-    {% for post in posts_in_category reversed %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endif %}
-{% endfor %}
+<div class="portfolio-page publications-page" id="publication-browser">
+  <p class="portfolio-intro">Journal articles, working papers, and conference presentations. Select a category to explore the list.</p>
+  <div class="publication-filters" role="group" aria-label="Filter publications" hidden>
+    <button type="button" data-filter="all" aria-pressed="true">All <span data-count="all"></span></button>
+    <button type="button" data-filter="journal" aria-pressed="false">Journal Articles <span data-count="journal"></span></button>
+    <button type="button" data-filter="working" aria-pressed="false">Preprints &amp; Manuscripts <span data-count="working"></span></button>
+    <button type="button" data-filter="conference" aria-pressed="false">Conference Presentations <span data-count="conference"></span></button>
+  </div>
+  <p class="publication-count" aria-live="polite"></p>
+  <div id="publication-list">
+  {% assign sorted_publications = site.publications | sort: "display_order" %}
+  {% for post in sorted_publications %}
+    {% assign group = post.category %}
+    {% if group == 'preprint' or group == 'manuscript' %}{% assign group = 'working' %}{% endif %}
+    <article class="portfolio-card publication-card" data-category="{{ group }}">
+      <div class="publication-eyebrow">{{ post.display_kind | escape }}{% if post.display_year and post.display_year != '' %} · {{ post.display_year | escape }}{% endif %}</div>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      <p class="publication-authors">{{ post.display_authors | escape | replace: 'Yuhan Nian', '<strong>Yuhan Nian</strong>' }}</p>
+      <p class="portfolio-meta">{{ post.display_venue | escape }}</p>
+      <div class="portfolio-links">
+        {% if post.display_link and post.display_link != '' %}
+          {% assign resource = post.display_link %}
+          {% assign prefix = resource | slice: 0, 1 %}
+          {% if prefix == '/' %}{% assign resource = resource | relative_url %}{% endif %}
+          <a class="portfolio-link" href="{{ resource | escape }}">{{ post.display_action | escape }}</a>
+        {% endif %}
+        {% if post.status == 'In Preparation' %}<span class="portfolio-note">Manuscript available upon request</span>{% endif %}
+      </div>
+      {% if post.citation %}
+      <details class="portfolio-details citation-details"><summary>Full citation</summary><p>{{ post.citation }}</p></details>
+      {% endif %}
+    </article>
+  {% endfor %}
+  </div>
+</div>
+<script src="{{ '/assets/js/publication-filters.js' | relative_url }}" defer></script>

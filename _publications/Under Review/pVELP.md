@@ -12,4 +12,11 @@ citation: >
   Mattar, A., Elsenousi, A., Garcha, P., Liao, K., Shafii, A., & Loor, G. (2025). 
   <em>Contemporary lung transplant outcomes with portable ex-vivo lung perfusion: 
   A single-center analysis.</em> Manuscript under review at <em>Transplant International</em>.
+display_order: 4
+display_authors: R. Fernandez, A. Leon-Pena, Yuhan Nian, M. Li, M. Salan-Gomez, E. D’Silva, A. Mattar, A. Elsenousi, P. Garcha, K. Liao, A. Shafii, G. Loor
+display_year: '2025'
+display_venue: Transplant International · Under review
+display_kind: Manuscript under review
+display_link: ''
+display_action: ''
 ---

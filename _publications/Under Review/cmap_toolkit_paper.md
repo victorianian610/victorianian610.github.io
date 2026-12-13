@@ -13,4 +13,11 @@ citation: >
   Open Source Text Analysis for Qualitative and Computational Social Science.</em>
   <em>arXiv preprint</em>
   <a href="https://doi.org/10.48550/arXiv.2510.16140">arXiv:2510.16140</a>.
+display_order: 2
+display_authors: Corey M. Abramson, Yuhan Nian
+display_year: '2025'
+display_venue: arXiv:2510.16140
+display_kind: Preprint
+display_link: https://doi.org/10.48550/arXiv.2510.16140
+display_action: Read preprint
 ---

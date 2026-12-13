@@ -19,8 +19,8 @@ My research experience spans online conformal prediction, clinical outcome analy
 
 - [Online Conformal Prediction by Super Learner Ensembling]({{ '/research/#online-conformal-prediction' | relative_url }}) — sequential prediction and uncertainty quantification.
 - [Contemporary Outcomes of Portable EVLP in Lung Transplantation]({{ '/research/#evlp-lung-transplantation' | relative_url }}) — clinical outcome analysis and propensity-score weighting.
-- [Uncertainty Quantification and Selective Prediction for Medical LLMs]({{ '/projects/#medical-llms' | relative_url }}) — conformal prediction and calibration.
-- [Causal Analysis of Anticoagulant Prophylaxis Using MIMIC-IV Data]({{ '/projects/#mimic-iv' | relative_url }}) — EHR data and causal inference.
+- [Building a Trustworthy Small Model for Medical Question Answering]({{ '/projects/#medical-llms' | relative_url }}) — conformal prediction and calibration.
+- [Anticoagulant Prophylaxis and Venous Thromboembolism (MIMIC-IV)]({{ '/projects/#mimic-iv' | relative_url }}) — EHR data and causal inference.
 
 [Research]({{ '/research/' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }}) · [Curriculum Vitae]({{ '/CV/' | relative_url }})
 
@@ -30,6 +30,23 @@ My research experience spans online conformal prediction, clinical outcome analy
 - **2026:** Our dementia research was published in *Social Science & Medicine* ([paper](https://doi.org/10.1016/j.socscimed.2026.119829)).
 - **August 2026:** Started my M.S. in Data Science at Columbia University.
 - **May 2026:** Graduated from Rice University with dual degrees in Statistics and Asian Studies.
+
+## Technical Skills
+
+**Programming:** Python (PyTorch, NumPy, Pandas, scikit-learn, TensorFlow, NLTK), R (dplyr, ggplot2, survival, PSweight), SQL, PySpark
+
+**Statistical Methods:** Conformal Prediction, Uncertainty Quantification, Time Series Analysis, Bayesian Inference, Causal Inference, Propensity Score Methods, Bootstrap, Hypothesis Testing, A/B Testing
+
+**Data Visualization & Research Tools:** Matplotlib, Seaborn, Plotly, Dash, Tableau, Streamlit, Git, Hugging Face, Weights & Biases
+
+**Additional Engineering Tools:** Spark, AWS EMR, Google Cloud, Docker, Airflow, MySQL, Redshift, Snowflake, JavaScript, HTML/CSS, Power BI, Excel
+
+## Selected Honors & Awards
+
+- Most Outstanding Senior Award, Department of Statistics, Rice University
+- Distinction in Research and Creative Work, Department of Statistics, Rice University (2025)
+- President’s Honor Roll (2023–2025)
+- CLIC Language Study Award (2023)
 
 ## Beyond Statistics
 

@@ -5,43 +5,58 @@ permalink: /projects/
 author_profile: true
 ---
 
-## Uncertainty Quantification and Selective Prediction for Medical LLMs
-{: #medical-llms}
+<div class="portfolio-page" markdown="0">
+<p class="portfolio-intro">Selected course projects in biomedical data science, machine learning, and scalable analytics.</p>
+<article class="portfolio-card" id="medical-llms">
+<h2>Building a Trustworthy Small Model for Medical Question Answering</h2>
+<p class="portfolio-meta">Columbia University · Foundation Model Engineering · Sep–Dec 2026</p>
+<div class="portfolio-tags"><span>Medical NLP</span><span>Conformal prediction</span><span>Calibration</span></div>
+<p class="portfolio-summary">A team project on whether a small language model can be tuned on a single GPU for medical multiple-choice question answering, with attention to reliability and abstention. My conformal prediction evaluation achieved 89.5% (LAC) and 90.9% (APS) empirical coverage against a 90% target.</p>
+<details class="portfolio-details"><summary>My contributions</summary>
+<ul class="portfolio-bullets">
+<li>Developed a reproducible Python evaluation pipeline for Qwen3-4B medical question answering, benchmarking four MedAbstain variants across 4,028 model-question evaluations to assess predictive accuracy, calibration, uncertainty, and abstention behavior.</li>
+<li>Implemented conformal prediction methods, including Least Ambiguous Classifier (LAC) and Adaptive Prediction Sets (APS), using 301 calibration and 706 evaluation examples, achieving empirical coverage of 89.5% and 90.9%, respectively, against a nominal coverage target of 90%.</li>
+<li>Designed comparative experiments to investigate accuracy–coverage trade-offs, expected calibration error (ECE), and selective prediction performance, establishing reproducible evaluation workflows using PyTorch, Hugging Face, and Weights &amp; Biases.</li>
+</ul>
+</details>
+<div class="portfolio-links"><a class="portfolio-link" href="{{ '/files/Medical_LLM_Final_Presentation.pdf' | relative_url }}">View presentation (PDF)</a></div>
+<p class="portfolio-note">Team: Taylor Le Lievre, Bella Wang, Victoria Nian, Woohyeon Her, Zhicheng Jiang. The contribution details include my evaluation work; the presentation covers the broader team project.</p>
+</article>
 
-*Graduate course project · Foundation Model Engineering, Columbia University · Sep 2026 – Dec 2026*
+<article class="portfolio-card" id="mimic-iv">
+<h2>Comparing Unfractionated Heparin and Enoxaparin Prophylaxis to the Occurrence of Venous Thromboembolism among Patients in Surgical ICU</h2>
+<p class="portfolio-meta">Rice University · STAT 530 Causal Analysis · Jan–Apr 2025</p>
+<div class="portfolio-tags"><span>EHR data</span><span>Causal inference</span><span>Propensity scores</span></div>
+<p class="portfolio-summary">An observational study comparing anticoagulant prophylaxis and venous thromboembolism outcomes using MIMIC-IV–derived data, including a matched cohort of 622 patients.</p>
+<details class="portfolio-details"><summary>Methods and analysis</summary>
+<ul class="portfolio-bullets">
+<li>Analyzed MIMIC-IV–derived EHR data using 12 clinical and demographic covariates; implemented logistic regression, BART, and causal forest models in Python to compare effects of heparin versus enoxaparin on venous thromboembolism outcomes.</li>
+<li>Applied 1:1 propensity-score matching in R to construct a balanced cohort of 622 patients, evaluated covariate balance using standardized mean differences, and estimated confidence intervals through 500 bootstrap resamples.</li>
+</ul>
+</details>
+<p class="portfolio-note">Team: Amber Hu and Victoria Nian · Instructor: Dr. Chad Shaw.</p>
+</article>
 
-- Developed a reproducible Python evaluation pipeline for Qwen3-4B medical question answering, benchmarking four MedAbstain variants across 4,028 model-question evaluations to assess predictive accuracy, calibration, uncertainty, and abstention behavior.
-- Implemented conformal prediction methods, including Least Ambiguous Classifier (LAC) and Adaptive Prediction Sets (APS), using 301 calibration and 706 evaluation examples, achieving empirical coverage of 89.5% and 90.9%, respectively, against a nominal coverage target of 90%.
-- Designed comparative experiments to investigate accuracy–coverage trade-offs, expected calibration error (ECE), and selective prediction performance, establishing reproducible evaluation workflows using PyTorch, Hugging Face, and Weights & Biases.
+<article class="portfolio-card" id="supermarket-vision">
+<h2>Finding Products on Real Supermarket Shelves</h2>
+<p class="portfolio-meta">Columbia University · Deep Learning for Computer Vision · Fall 2026</p>
+<div class="portfolio-tags"><span>Computer vision</span><span>Object detection</span><span>Retrieval</span></div>
+<p class="portfolio-summary">Explored open-vocabulary product detection, detector distillation, and fine-grained retrieval on a self-collected dataset of supermarket shelf images. The project investigated a two-stage approach combining product localization and visual feature-based retrieval.</p>
+</article>
 
-## Causal Analysis of Anticoagulant Prophylaxis Using MIMIC-IV Data
-{: #mimic-iv}
+<article class="portfolio-card" id="pyspark-knn">
+<h2>Scalable kNN Text Classification with PySpark</h2>
+<p class="portfolio-meta">Rice University · Mar–Apr 2024</p>
+<div class="portfolio-tags"><span>PySpark</span><span>NLP</span><span>Distributed computing</span></div>
+<p class="portfolio-summary">Distributed text classification using TF-IDF representations and k-nearest neighbors.</p>
+<details class="portfolio-details"><summary>Technical details</summary>
+<ul class="portfolio-bullets">
+<li>Built a distributed k-Nearest Neighbors text-classification pipeline in PySpark on AWS EMR, processing 19,997 documents across 20 categories with RDD transformations and TF-IDF feature engineering.</li>
+<li>Implemented distributed similarity computation and classification logic in Spark, enabling scalable inference across high-dimensional text representations.</li>
+<li>Evaluated model generalization on 8 unseen Wikipedia articles, validating the classifier’s ability to assign out-of-sample documents to predefined topic categories.</li>
+</ul>
+</details>
+</article>
 
-*Undergraduate course project · Causal Analysis, Rice University · Jan 2025 – Apr 2025*
 
-- Analyzed MIMIC-IV–derived EHR data using 12 clinical and demographic covariates; implemented logistic regression, BART, and causal forest models in Python to compare effects of heparin versus enoxaparin on venous thromboembolism outcomes.
-- Applied 1:1 propensity-score matching in R to construct a balanced cohort of 622 patients, evaluated covariate balance using standardized mean differences, and estimated confidence intervals through 500 bootstrap resamples.
-
-## NASA (Rice Senior Capstone)
-{: #nasa-rice-senior-capstone}
-
-*Machine Learning Engineer Intern · Aug 2025 – Dec 2025 · Houston, TX*
-
-- Developed an autoencoder deep learning model for spacecraft thermal-risk prediction using 9.2M simulation records across 185 flight scenarios and 50K surface points, reducing simulation turnaround from 1 week to under 1 hour while outperforming benchmark methods by 5%.
-- Benchmarked 4 deep learning architectures for thermal hotspot prediction, evaluating predictive performance and inference latency to select the best-performing architecture in collaboration with NASA engineers.
-- Engineered thermal, spatial, and simulation-derived features and built automated model-training and validation pipelines to standardize feature generation across 185 flight scenarios, improving reproducibility of downstream model experiments.
-- Designed a model-validation framework comparing accuracy, latency, and robustness across architectures, enabling quantitative model-selection decisions for safety-critical thermal prediction.
-
-## Finding Products on Real Supermarket Shelves
-
-*Graduate course project · Deep Learning for Computer Vision, Columbia University · Fall 2026*
-
-Explored open-vocabulary product detection, detector distillation, and fine-grained retrieval on a self-collected dataset of supermarket shelf images. The project investigated a two-stage approach combining product localization and visual feature-based retrieval.
-
-## Scalable kNN Text Classification with PySpark
-
-*Rice University · Mar 2024 – Apr 2024*
-
-- Built a distributed k-Nearest Neighbors text-classification pipeline in PySpark on AWS EMR, processing 19,997 documents across 20 categories with RDD transformations and TF-IDF feature engineering.
-- Implemented distributed similarity computation and classification logic in Spark, enabling scalable inference across high-dimensional text representations.
-- Evaluated model generalization on 8 unseen Wikipedia articles, validating the classifier’s ability to assign out-of-sample documents to predefined topic categories.
+</div>
