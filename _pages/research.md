@@ -1,12 +1,13 @@
 ---
 layout: single
-title: "Research"
+title: "Research Experience"
 permalink: /research/
 author_profile: true
 ---
 
 <div class="portfolio-page" markdown="0">
-<p class="portfolio-intro">Research assistantships in statistical methodology, clinical outcomes, computational social science, and trustworthy machine learning. See <a href="{{ '/publications/' | relative_url }}">Publications</a> for formal citations and manuscript status.</p>
+{% include research-navigation.html %}
+<p class="portfolio-intro">Research assistantships in statistical methodology, clinical outcomes, computational social science, and trustworthy machine learning. This page focuses on my research contributions; Publications &amp; Manuscripts contains the formal scholarly record.</p>
 <article class="portfolio-card" id="evlp-lung-transplantation">
 <h2>Contemporary Outcomes of Portable EVLP in Lung Transplantation</h2>
 <p class="portfolio-meta">Rice University · Research Assistant · Sep 2025–Jan 2026</p>
@@ -40,18 +41,18 @@ author_profile: true
 </article>
 
 <article class="portfolio-card" id="cmap">
-<h2>Cultural Mapping Visualization Toolkit (CMAP)</h2>
+<h2>Cultural Mapping and Pattern Analysis (CMAP) Visualization Toolkit</h2>
 <p class="portfolio-meta">Rice University · Research Assistant · Aug 2024–Oct 2025</p>
-<div class="portfolio-tags"><span>Computational social science</span><span>NLP</span><span>Dementia research</span></div>
-<p class="portfolio-summary">Open-source NLP tools for interpreting qualitative health-research text, applied to dementia research spanning 117 interviews and 314 site visits.</p>
+<div class="portfolio-tags"><span>Computational social science</span><span>NLP</span><span>Open-source software</span></div>
+<p class="portfolio-summary">An open-source Python toolkit for computational text analysis and interactive visualization in qualitative and computational social science.</p>
+<div class="portfolio-links"><a class="portfolio-link" href="https://doi.org/10.48550/arXiv.2510.16140">Read toolkit preprint <span aria-hidden="true">↗</span></a></div>
 <details class="portfolio-details"><summary>Research contributions</summary>
 <ul class="portfolio-bullets">
-<li>Developed CMAP, an open-source Python NLP toolkit using RoBERTa embeddings, TF-IDF, semantic similarity, and network analysis to extract interpretable patterns from qualitative health-research text.</li>
-<li>Applied CMAP to a study of Alzheimer’s disease and related dementias spanning 117 interviews and 314 site visits, mapping shared cultural schemas in narratives from people living with dementia and care-partners.</li>
-<li>Translated computational findings into interactive Plotly/Dash visualizations for interdisciplinary researchers, supporting a study published in <em>Social Science &amp; Medicine</em> and demonstrating how computational analysis can complement ethnography in real-world health research.</li>
+<li>Designed an open-source toolkit for computational text analysis in social science and health policy research.</li>
+<li>Integrated RoBERTa, TF-IDF, and Cosine/Jaccard similarity to extract semantic associations from user transcripts.</li>
+<li>Developed interactive semantic network, heatmap, and t-SNE visualization modules using Plotly and Dash.</li>
 </ul>
 </details>
-<div class="portfolio-links"><a class="portfolio-link" href="https://doi.org/10.1016/j.socscimed.2026.119829">Journal article</a><a class="portfolio-link" href="https://doi.org/10.48550/arXiv.2510.16140">Toolkit preprint</a></div>
 <p class="portfolio-note">Advisor: Dr. Corey M. Abramson.</p>
 </article>
 

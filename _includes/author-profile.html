@@ -23,76 +23,19 @@
     {% endif %}
   </div>
 
-  <div class="author__urls-wrapper">
-    <button class="btn btn--inverse">Follow</button>
-    <ul class="author__urls social-icons">
-      {% if author.location %}
-        <li class="author__desktop">
-          <i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>{{ author.location }}
-        </li>
-      {% endif %}
-      {% if author.employer %}
-        <li class="author__desktop">
-          <i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ author.employer }}
-        </li>
-      {% endif %}
-      {% if author.uri %}
-        <li>
-          <a href="{{ author.uri }}">
-            <i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}
-          </a>
-        </li>
-      {% endif %}
-      {% if author.email %}
-        <li>
-          <a href="mailto:{{ author.email }}">
-            <i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}
-          </a>
-        </li>
-      {% endif %}
-
-      {% if author.github %}
-        <li>
-          <a href="https://github.com/{{ author.github }}">
-            <i class="fab fa-fw fa-github icon-pad-right" aria-hidden="true"></i>GitHub
-          </a>
-        </li>
-      {% endif %}
-      {% if author.linkedin %}
-        <li>
-          <a href="https://www.linkedin.com/in/{{ author.linkedin }}">
-            <i class="fab fa-fw fa-linkedin icon-pad-right" aria-hidden="true"></i>LinkedIn
-          </a>
-        </li>
-      {% endif %}
-      {% if author.googlescholar %}
-        <li>
-          <a href="{{ author.googlescholar }}">
-            <i class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar
-          </a>
-        </li>
-      {% endif %}
-      {% if author.orcid %}
-        <li>
-          <a href="{{ author.orcid }}">
-            <i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID
-          </a>
-        </li>
-      {% endif %}
-      {% if author.researchgate %}
-        <li>
-          <a href="{{ author.researchgate }}">
-            <i class="fab fa-fw fa-researchgate icon-pad-right" aria-hidden="true"></i>ResearchGate
-          </a>
-        </li>
-      {% endif %}
-      {% if author.twitter %}
-        <li>
-          <a href="https://twitter.com/{{ author.twitter }}">
-            <i class="fab fa-fw fa-x-twitter icon-pad-right" aria-hidden="true"></i>X (formerly Twitter)
-          </a>
-        </li>
-      {% endif %}
-    </ul>
+  <div class="profile-contact">
+    <div class="profile-affiliation">
+      {% if author.location %}<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>{{ author.location | escape }}</span>{% endif %}
+      {% if author.employer %}<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5M4 10h16M6 11v7m4-7v7m4-7v7m4-7v7M3 20h18"/></svg>{{ author.employer | escape }}</span>{% endif %}
+    </div>
+    <nav class="profile-social" aria-label="Contact and social profiles">
+      {% if author.email %}<a href="mailto:{{ author.email }}" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email</span></a>{% endif %}
+      {% if author.linkedin %}<a href="https://www.linkedin.com/in/{{ author.linkedin }}" title="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7m4 0v-7m0 3a3 3 0 0 1 6 0v4"/><circle cx="8" cy="7" r=".7" fill="currentColor"/></svg><span>LinkedIn</span></a>{% endif %}
+      {% if author.github %}<a href="https://github.com/{{ author.github }}" title="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-3.6a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.3 5.6-6A4.7 4.7 0 0 0 18.5 7a4.4 4.4 0 0 0-.1-3.3S17.3 3.4 15 5a12 12 0 0 0-6 0C6.7 3.4 5.6 3.7 5.6 3.7A4.4 4.4 0 0 0 5.5 7a4.7 4.7 0 0 0-1.3 3.1c0 4.7 2.9 5.7 5.6 6a3 3 0 0 0-.8 2.3V22"/></svg><span>GitHub</span></a>{% endif %}
+      {% if author.googlescholar %}<a href="{{ author.googlescholar }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 13 4-4M8 16l-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m4 0 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" transform="translate(1 0)"/></svg><span>Google Scholar</span></a>{% endif %}
+      {% if author.orcid %}<a href="{{ author.orcid }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 13 4-4M8 16l-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m4 0 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" transform="translate(1 0)"/></svg><span>ORCID</span></a>{% endif %}
+      {% if author.researchgate %}<a href="{{ author.researchgate }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 13 4-4M8 16l-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m4 0 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" transform="translate(1 0)"/></svg><span>ResearchGate</span></a>{% endif %}
+      {% if author.uri %}<a href="{{ author.uri }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 13 4-4M8 16l-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m4 0 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" transform="translate(1 0)"/></svg><span>Website</span></a>{% endif %}
+    </nav>
   </div>
 </div>

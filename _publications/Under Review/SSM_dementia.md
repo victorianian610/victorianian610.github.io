@@ -13,7 +13,7 @@ citation: >
   <a href="https://doi.org/10.1016/j.socscimed.2026.119829">https://doi.org/10.1016/j.socscimed.2026.119829</a>.
 display_order: 1
 display_authors: Corey M. Abramson, Kieran L. Turner, Ignacia Arteaga, Alma Hernández de Jesús, Brandi Ginn, Yuhan Nian, Daniel Dohan
-display_year: '2026'
+display_year: 'Nov 2026'
 display_venue: Social Science & Medicine · Vol. 409 · Article 119829
 display_kind: Journal article
 display_link: https://doi.org/10.1016/j.socscimed.2026.119829

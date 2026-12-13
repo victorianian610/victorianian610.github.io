@@ -12,6 +12,7 @@ author_profile: true
 <p class="portfolio-meta">Columbia University · Foundation Model Engineering · Sep–Dec 2026</p>
 <div class="portfolio-tags"><span>Medical NLP</span><span>Conformal prediction</span><span>Calibration</span></div>
 <p class="portfolio-summary">A team project on whether a small language model can be tuned on a single GPU for medical multiple-choice question answering, with attention to reliability and abstention. My conformal prediction evaluation achieved 89.5% (LAC) and 90.9% (APS) empirical coverage against a 90% target.</p>
+<div class="portfolio-links portfolio-materials"><a class="portfolio-link material-link" href="{{ '/files/Medical_LLM_Final_Presentation.pdf' | relative_url }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6M9 16h6" stroke-linecap="round" stroke-linejoin="round"/></svg>View slides (PDF) <span aria-hidden="true">↗</span></a></div>
 <details class="portfolio-details"><summary>My contributions</summary>
 <ul class="portfolio-bullets">
 <li>Developed a reproducible Python evaluation pipeline for Qwen3-4B medical question answering, benchmarking four MedAbstain variants across 4,028 model-question evaluations to assess predictive accuracy, calibration, uncertainty, and abstention behavior.</li>
@@ -19,7 +20,7 @@ author_profile: true
 <li>Designed comparative experiments to investigate accuracy–coverage trade-offs, expected calibration error (ECE), and selective prediction performance, establishing reproducible evaluation workflows using PyTorch, Hugging Face, and Weights &amp; Biases.</li>
 </ul>
 </details>
-<div class="portfolio-links"><a class="portfolio-link" href="{{ '/files/Medical_LLM_Final_Presentation.pdf' | relative_url }}">View presentation (PDF)</a></div>
+
 <p class="portfolio-note">Team: Taylor Le Lievre, Bella Wang, Victoria Nian, Woohyeon Her, Zhicheng Jiang. The contribution details include my evaluation work; the presentation covers the broader team project.</p>
 </article>
 
@@ -28,6 +29,7 @@ author_profile: true
 <p class="portfolio-meta">Rice University · STAT 530 Causal Analysis · Jan–Apr 2025</p>
 <div class="portfolio-tags"><span>EHR data</span><span>Causal inference</span><span>Propensity scores</span></div>
 <p class="portfolio-summary">An observational study comparing anticoagulant prophylaxis and venous thromboembolism outcomes using MIMIC-IV–derived data, including a matched cohort of 622 patients.</p>
+<div class="portfolio-links portfolio-materials"><a class="portfolio-link material-link" href="{{ '/files/STAT530_Causal_Analysis_Slides.pdf' | relative_url }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6M9 16h6" stroke-linecap="round" stroke-linejoin="round"/></svg>View slides (PDF) <span aria-hidden="true">↗</span></a></div>
 <details class="portfolio-details"><summary>Methods and analysis</summary>
 <ul class="portfolio-bullets">
 <li>Analyzed MIMIC-IV–derived EHR data using 12 clinical and demographic covariates; implemented logistic regression, BART, and causal forest models in Python to compare effects of heparin versus enoxaparin on venous thromboembolism outcomes.</li>

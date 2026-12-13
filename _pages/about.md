@@ -1,5 +1,6 @@
 ---
 permalink: /
+layout: single
 title: "Welcome!"
 author_profile: true
 redirect_from:
@@ -22,24 +23,31 @@ My research experience spans online conformal prediction, clinical outcome analy
 - [Building a Trustworthy Small Model for Medical Question Answering]({{ '/projects/#medical-llms' | relative_url }}) — conformal prediction and calibration.
 - [Anticoagulant Prophylaxis and Venous Thromboembolism (MIMIC-IV)]({{ '/projects/#mimic-iv' | relative_url }}) — EHR data and causal inference.
 
-[Research]({{ '/research/' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }}) · [Curriculum Vitae]({{ '/CV/' | relative_url }})
+[Research & Publications]({{ '/research/' | relative_url }}) · [Curriculum Vitae]({{ '/CV/' | relative_url }})
 
 ## Recent News
 
-- **December 2026:** Worked on uncertainty quantification and selective prediction for medical LLMs at Columbia.
-- **2026:** Our dementia research was published in *Social Science & Medicine* ([paper](https://doi.org/10.1016/j.socscimed.2026.119829)).
-- **August 2026:** Started my M.S. in Data Science at Columbia University.
-- **May 2026:** Graduated from Rice University with dual degrees in Statistics and Asian Studies.
+<div class="portfolio-page" markdown="0">
+<ol class="news-timeline">
+<li><span class="news-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v7l-5 8a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-8V3M8 15h8"/></svg></span><div><time datetime="2026-12">December 2026</time><p>Completed a team project on <a href="{{ '/projects/#medical-llms' | relative_url }}">trustworthy medical question answering</a> at Columbia University.</p></div></li>
+<li><span class="news-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h8"/></svg></span><div><time datetime="2026-11">November 2026</time><p>Our dementia research was published in <a href="https://doi.org/10.1016/j.socscimed.2026.119829"><em>Social Science &amp; Medicine</em></a>.</p></div></li>
+<li><span class="news-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v6c4 3 8 3 12 0v-6M22 9v6"/></svg></span><div><time datetime="2026-08">August 2026</time><p>Started my M.S. in Data Science at Columbia University.</p></div></li>
+<li><span class="news-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v6c4 3 8 3 12 0v-6M22 9v6"/></svg></span><div><time datetime="2026-05">May 2026</time><p>Graduated from Rice University with dual degrees in Statistics and Asian Studies.</p></div></li>
+</ol>
+</div>
 
 ## Technical Skills
 
-**Programming:** Python (PyTorch, NumPy, Pandas, scikit-learn, TensorFlow, NLTK), R (dplyr, ggplot2, survival, PSweight), SQL, PySpark
-
-**Statistical Methods:** Conformal Prediction, Uncertainty Quantification, Time Series Analysis, Bayesian Inference, Causal Inference, Propensity Score Methods, Bootstrap, Hypothesis Testing, A/B Testing
-
-**Data Visualization & Research Tools:** Matplotlib, Seaborn, Plotly, Dash, Tableau, Streamlit, Git, Hugging Face, Weights & Biases
-
-**Additional Engineering Tools:** Spark, AWS EMR, Google Cloud, Docker, Airflow, MySQL, Redshift, Snowflake, JavaScript, HTML/CSS, Power BI, Excel
+<div class="portfolio-page" markdown="0">
+<div class="skills-grid">
+<section class="skill-card"><h3>Programming &amp; Databases</h3><div class="skill-tags"><span>Python</span><span>R</span><span>SQL</span><span>JavaScript</span><span>HTML/CSS</span><span>MySQL</span><span>Redshift</span><span>Snowflake</span></div></section>
+<section class="skill-card"><h3>Statistics &amp; Causal Inference</h3><div class="skill-tags"><span>Conformal Prediction</span><span>Uncertainty Quantification</span><span>Time Series Analysis</span><span>Bayesian Inference</span><span>Causal Inference</span><span>Propensity Score Methods</span><span>Bootstrap</span><span>Hypothesis Testing</span><span>A/B Testing</span></div></section>
+<section class="skill-card"><h3>Machine Learning &amp; NLP</h3><div class="skill-tags"><span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span><span>Hugging Face</span><span>NLTK</span></div></section>
+<section class="skill-card"><h3>Statistical Computing</h3><div class="skill-tags"><span>NumPy</span><span>Pandas</span><span>dplyr</span><span>ggplot2</span><span>survival</span><span>PSweight</span></div></section>
+<section class="skill-card"><h3>Data Visualization</h3><div class="skill-tags"><span>Matplotlib</span><span>Seaborn</span><span>Plotly</span><span>Dash</span><span>Tableau</span><span>Streamlit</span><span>Power BI</span><span>Excel</span></div></section>
+<section class="skill-card"><h3>Data Engineering &amp; Research Infrastructure</h3><div class="skill-tags"><span>PySpark</span><span>Spark</span><span>AWS EMR</span><span>Google Cloud</span><span>Docker</span><span>Airflow</span><span>Git</span><span>Weights &amp; Biases</span></div></section>
+</div>
+</div>
 
 ## Selected Honors & Awards
 

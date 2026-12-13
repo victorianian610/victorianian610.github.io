@@ -1,8 +1,6 @@
 main:
-  - title: "Research"
+  - title: "Research & Publications"
     url: /research/
-  - title: "Publications"
-    url: /publications/
   - title: "Projects"
     url: /projects/
   - title: "Professional Experience"

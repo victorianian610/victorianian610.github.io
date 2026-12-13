@@ -22,10 +22,12 @@ author_profile: true
 </article>
 
 <article class="portfolio-card" id="nasa-reentry">
-<h2>Efficient Machine Learning Approaches to Complement Spacecraft Reentry Simulations</h2>
-<p class="portfolio-meta">NASA × Rice University · Machine Learning Engineer Intern · Senior Capstone · Aug–Dec 2025 · Houston, TX</p>
+<h2>NASA × Rice University</h2>
+<p class="portfolio-meta">Machine Learning Engineer Intern · Senior Capstone · Aug–Dec 2025 · Houston, TX</p>
+<p class="portfolio-subtitle">Efficient Machine Learning Approaches to Complement Spacecraft Reentry Simulations</p>
 <div class="portfolio-tags"><span>Surrogate modeling</span><span>Deep learning</span><span>Scientific computing</span></div>
 <p class="portfolio-summary">Developed machine learning surrogates for spacecraft surface heat-flux prediction. The team poster reports that 99.99% of points were within 5% of actual values in five-fold cross-validation.</p>
+<div class="portfolio-links portfolio-materials"><a class="portfolio-link material-link" href="{{ '/files/NASA_Reentry_Poster.pdf' | relative_url }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6M9 16h6" stroke-linecap="round" stroke-linejoin="round"/></svg>View poster (PDF) <span aria-hidden="true">↗</span></a></div>
 <details class="portfolio-details"><summary>Responsibilities and results</summary>
 <ul class="portfolio-bullets">
 <li>Developed an autoencoder deep learning model for spacecraft thermal-risk prediction using 9.2M simulation records across 185 flight scenarios and 50K surface points, reducing simulation turnaround from 1 week to under 1 hour while outperforming benchmark methods by 5%.</li>
@@ -34,7 +36,7 @@ author_profile: true
 <li>Designed a model-validation framework comparing accuracy, latency, and robustness across architectures, enabling quantitative model-selection decisions for safety-critical thermal prediction.</li>
 </ul>
 </details>
-<div class="portfolio-links"><a class="portfolio-link" href="{{ '/files/NASA_Reentry_Poster.pdf' | relative_url }}">View research poster (PDF)</a></div>
+
 <p class="portfolio-note">NASA-sponsored Rice capstone. Team: Edwin Low, Ronaldo Rojas, Victoria Nian, Bruce Wang, Zachary Kepe.</p>
 </article>
 
