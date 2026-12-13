@@ -12,9 +12,27 @@ Hello! I’m **Yuhan (Victoria) Nian**, a master's student in Data Science at [C
 
 ## Research Interests
 
-My research interests lie in statistical learning, uncertainty quantification, conformal prediction, time series analysis, and causal inference, with a particular focus on developing reliable and interpretable machine learning methods for biomedical and real-world data.
+My research interests lie at the intersection of statistical learning, machine learning, and applied data science, with a particular emphasis on uncertainty quantification, conformal prediction, time series analysis, causal inference, and trustworthy AI.
 
-My research experience spans online conformal prediction, clinical outcome analysis, computational social science, and trustworthy artificial intelligence. I am interested in bridging statistical methodology and machine learning to address complex research questions.
+I am interested in developing reliable and interpretable computational methods to understand complex real-world phenomena, with applications spanning biomedical data science, natural language processing, computational social science, and human–AI interaction.
+
+<div class="portfolio-page" markdown="0">
+<section class="portfolio-card" style="margin-bottom:.75rem">
+<h3 style="font-size:1rem;line-height:1.4;margin:0 0 .35rem;padding:0;border:0;color:var(--pf-accent)">Statistical Learning &amp; Inference</h3>
+<p class="portfolio-summary">Developing statistically rigorous methods for prediction, inference, and decision-making under uncertainty.</p>
+<div class="portfolio-tags" style="margin-bottom:0"><span>Conformal Prediction</span><span>Uncertainty Quantification</span><span>Time Series Analysis</span><span>Causal Inference</span><span>Bayesian Inference</span><span>Ensemble Learning</span></div>
+</section>
+<section class="portfolio-card" style="margin-bottom:.75rem">
+<h3 style="font-size:1rem;line-height:1.4;margin:0 0 .35rem;padding:0;border:0;color:var(--pf-accent)">Trustworthy AI &amp; Machine Learning</h3>
+<p class="portfolio-summary">Improving the reliability, interpretability, and evaluation of machine learning systems.</p>
+<div class="portfolio-tags" style="margin-bottom:0"><span>Large Language Models</span><span>Natural Language Processing</span><span>Model Interpretability</span><span>Calibration</span><span>Selective Prediction</span><span>Deep Learning</span></div>
+</section>
+<section class="portfolio-card" style="margin-bottom:.75rem">
+<h3 style="font-size:1rem;line-height:1.4;margin:0 0 .35rem;padding:0;border:0;color:var(--pf-accent)">Interdisciplinary Data Science</h3>
+<p class="portfolio-summary">Applying statistical and computational methods to understand human health, behavior, and social systems.</p>
+<div class="portfolio-tags" style="margin-bottom:0"><span>Biomedical Data Science</span><span>Computational Social Science</span><span>Human–AI Interaction</span><span>Behavioral Analytics</span><span>Experimental Design</span></div>
+</section>
+</div>
 
 ## Selected Research and Projects
 
