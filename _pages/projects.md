@@ -6,7 +6,22 @@ author_profile: true
 ---
 
 <div class="portfolio-page" markdown="0">
-<p class="portfolio-intro">Selected course projects in biomedical data science, machine learning, and scalable analytics.</p>
+<p class="portfolio-intro">Selected projects in human-centered product design, biomedical data science, machine learning, and scalable analytics.</p>
+<article class="portfolio-card" id="communa">
+<h2>Communa: Human-Centered Product Design</h2>
+<p class="portfolio-meta">Rice Design-a-thon · UI/UX Designer &amp; Project Lead · Feb–Mar 2025</p>
+<div class="portfolio-tags"><span>UI/UX</span><span>Figma</span><span>User research</span><span>Interaction design</span></div>
+<p class="portfolio-summary">Staying Human in the Age of AI — a social mapping application concept designed to help people discover public spaces, local events, and meaningful opportunities for real-world interaction. Our four-person team used insights from 200 user survey responses to inform the product design.</p>
+<div class="portfolio-links portfolio-materials"><a class="portfolio-link material-link" href="https://devpost.com/software/communa-wmb9y3" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M13 5h6v6M19 5l-9 9M19 14v5H5V5h5" stroke-linecap="round" stroke-linejoin="round"/></svg>View Devpost <span aria-hidden="true">↗</span></a> <a class="portfolio-link material-link" href="{{ '/files/Communa_Product_Portfolio.pdf' | relative_url }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6M9 16h6" stroke-linecap="round" stroke-linejoin="round"/></svg>View product portfolio (PDF) <span aria-hidden="true">↗</span></a></div>
+<details class="portfolio-details"><summary>Design process and contributions</summary>
+<ul class="portfolio-bullets">
+<li>Led a four-person team in designing a social mapping application, leveraging 200 user survey responses and competitive analysis to identify user pain points, define product requirements, and develop high-fidelity interactive prototypes in Figma.</li>
+<li>Designed and iterated on end-to-end user journeys, including personalized onboarding, event discovery, advanced filtering, contextual map previews, and social engagement features, refining interface usability through user flow testing.</li>
+</ul>
+</details>
+<p class="portfolio-note">Deliverable: high-fidelity interactive product prototype and design portfolio.</p>
+</article>
+
 <article class="portfolio-card" id="medical-llms">
 <h2>Building a Trustworthy Small Model for Medical Question Answering</h2>
 <p class="portfolio-meta">Columbia University · Foundation Model Engineering · Sep–Dec 2026</p>
