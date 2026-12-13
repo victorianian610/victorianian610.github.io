@@ -16,12 +16,12 @@ display_authors: Yuhan Nian, J. Liu, M. Li
 display_year: ''
 display_venue: First-author manuscript · In preparation
 display_kind: Manuscript in preparation
-display_link: /files/44_Nian_vn23.pdf
+display_link: /files/Online_Conformal_Prediction_Poster.pdf
 display_action: View poster (PDF)
 ---
 
 This manuscript introduces a **Super Learner–based online conformal prediction framework** designed to achieve valid coverage guarantees while improving predictive efficiency through adaptive meta-learning.  
 It is part of ongoing research integrating ensemble learning and conformal prediction for time series forecasting.
 
-You can also find the poster [PDF here](/files/44_Nian_vn23.pdf).
+You can also find the poster [PDF here](/files/Online_Conformal_Prediction_Poster.pdf).
 ---

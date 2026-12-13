@@ -36,7 +36,7 @@ author_profile: true
 <li>Improved prediction interval efficiency by narrowing prediction intervals by 30% vs. the best single model and 14% vs. AdaHedge, while preserving coverage across simulation studies.</li>
 </ul>
 </details>
-<div class="portfolio-links"><a class="portfolio-link" href="{{ '/files/44_Nian_vn23.pdf' | relative_url }}">View research poster (PDF)</a><a class="portfolio-link" href="{{ '/publication/to-be-submitted/superlearner-conformal' | relative_url }}">Manuscript details</a></div>
+<div class="portfolio-links"><a class="portfolio-link" href="{{ '/files/Online_Conformal_Prediction_Poster.pdf' | relative_url }}">View research poster (PDF)</a><a class="portfolio-link" href="{{ '/publication/to-be-submitted/superlearner-conformal' | relative_url }}">Manuscript details</a></div>
 <p class="portfolio-note">Advisor: Dr. Meng Li · First-author manuscript available upon request.</p>
 </article>
 
